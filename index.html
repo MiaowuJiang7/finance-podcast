@@ -4,68 +4,102 @@
 <title>本喵的金融小课堂</title>
 <style>
 body{font-family:-apple-system,"PingFang SC",sans-serif;background:#171c26;color:#eee;
-     max-width:680px;margin:0 auto;padding:24px 16px 60px}
-h1{font-size:1.3em;margin:0 0 4px}
-.sub{color:#8a93a6;font-size:.85em;margin-bottom:24px}
-.ep{background:#202836;border-radius:12px;padding:14px;margin-bottom:14px}
-.ephead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.no{background:#e8b04b;color:#171c26;font-weight:700;border-radius:6px;
+     max-width:680px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.25em;margin:0 0 4px}
+.sub{color:#8a93a6;font-size:.85em;margin-bottom:12px}
+.bar{position:sticky;top:0;background:#171c26;padding:10px 0;z-index:2;
+     display:flex;gap:10px;align-items:center}
+.bar button{background:#e8b04b;border:0;border-radius:20px;padding:9px 18px;
+     font-size:.95em;font-weight:700;color:#171c26}
+#now{color:#8a93a6;font-size:.82em;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.ep{background:#202836;border-radius:12px;padding:12px 14px;margin-bottom:10px;
+    display:flex;align-items:center;gap:10px;cursor:pointer;border:1px solid transparent}
+.ep.on{border-color:#e8b04b;background:#28324a}
+.no{background:#3a445c;color:#e8b04b;font-weight:700;border-radius:6px;
     padding:2px 8px;font-size:.8em;white-space:nowrap}
+.ep.on .no{background:#e8b04b;color:#171c26}
 .ti{flex:1;font-size:.95em}
-.dt{color:#8a93a6;font-size:.8em}
-audio{width:100%;height:40px}
+.dt{color:#8a93a6;font-size:.78em;white-space:nowrap}
+.today{background:#4caf78;color:#10241a;font-weight:700;border-radius:6px;
+       padding:2px 7px;font-size:.75em}
+details.old{margin-top:18px;color:#8a93a6}
+details.old summary{cursor:pointer;font-size:.9em;padding:6px 0}
 .foot{color:#666;font-size:.75em;margin-top:30px;text-align:center}
 </style></head><body>
 <h1>🐱 本喵的金融小课堂</h1>
-<div class="sub">每天两三分钟，一个小故事讲透一个金融概念 · 自动更新</div>
-<div class="ep"><div class="ephead"><span class="no">第04课</span><span class="ti">最大回撤</span><span class="dt">12-07</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-07_lesson-04.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第03课</span><span class="ti">股息率</span><span class="dt">12-06</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-06_lesson-03.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第02课</span><span class="ti">PB，市净率</span><span class="dt">12-05</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-05_lesson-02.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第01课</span><span class="ti">PE，市盈率</span><span class="dt">12-04</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-04_lesson-01.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第16课</span><span class="ti">ETF折溢价</span><span class="dt">12-03</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-03_lesson-16.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第15课</span><span class="ti">PE百分位</span><span class="dt">12-02</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-02_lesson-15.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第14课</span><span class="ti">汇率</span><span class="dt">12-01</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-12-01_lesson-14.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第13课</span><span class="ti">美联储加息和降息</span><span class="dt">11-30</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-11-30_lesson-13.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第12课</span><span class="ti">CPI和通胀</span><span class="dt">11-29</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-11-29_lesson-12.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第11课</span><span class="ti">赎回费和管理费</span><span class="dt">11-28</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-11-28_lesson-11.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第10课</span><span class="ti">复利的力量</span><span class="dt">11-27</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-11-27_lesson-10.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第09课</span><span class="ti">相关系数</span><span class="dt">11-26</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-11-26_lesson-09.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第10课</span><span class="ti">复利的力量</span><span class="dt">10-28</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-28_lesson-10.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第21课</span><span class="ti">仓位管理</span><span class="dt">10-09</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-09_lesson-21.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第20课</span><span class="ti">止盈策略</span><span class="dt">10-08</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-08_lesson-20.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第19课</span><span class="ti">定投微笑曲线</span><span class="dt">10-07</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-07_lesson-19.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第18课</span><span class="ti">Alpha和Beta</span><span class="dt">10-06</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-06_lesson-18.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第17课</span><span class="ti">久期</span><span class="dt">10-05</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-05_lesson-17.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第14课</span><span class="ti">汇率</span><span class="dt">10-02</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-10-02_lesson-14.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第11课</span><span class="ti">赎回费和管理费</span><span class="dt">09-29</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-29_lesson-11.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第06课</span><span class="ti">定投策略</span><span class="dt">09-24</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-24_lesson-06.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第05课</span><span class="ti">夏普比率</span><span class="dt">09-23</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-23_lesson-05.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第04课</span><span class="ti">最大回撤</span><span class="dt">09-22</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-22_lesson-04.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第26课</span><span class="ti">行业轮动</span><span class="dt">09-14</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-14_lesson-26.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第25课</span><span class="ti">估值锚</span><span class="dt">09-13</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-13_lesson-25.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第24课</span><span class="ti">红利策略的底层逻辑</span><span class="dt">09-12</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-12_lesson-24.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第23课</span><span class="ti">黄金的定价逻辑</span><span class="dt">09-11</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-11_lesson-23.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第22课</span><span class="ti">黑天鹅事件</span><span class="dt">09-10</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-10_lesson-22.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第21课</span><span class="ti">仓位管理</span><span class="dt">09-09</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-09_lesson-21.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第20课</span><span class="ti">止盈策略</span><span class="dt">09-08</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-08_lesson-20.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第19课</span><span class="ti">定投微笑曲线</span><span class="dt">09-07</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-07_lesson-19.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第18课</span><span class="ti">Alpha和Beta</span><span class="dt">09-06</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-06_lesson-18.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第17课</span><span class="ti">久期</span><span class="dt">09-05</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-05_lesson-17.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第16课</span><span class="ti">ETF折溢价</span><span class="dt">09-04</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-04_lesson-16.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第15课</span><span class="ti">PE百分位</span><span class="dt">09-03</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-03_lesson-15.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第14课</span><span class="ti">汇率</span><span class="dt">09-02</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-02_lesson-14.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第13课</span><span class="ti">美联储加息和降息</span><span class="dt">09-01</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-09-01_lesson-13.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第12课</span><span class="ti">CPI和通胀</span><span class="dt">08-31</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-31_lesson-12.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第11课</span><span class="ti">赎回费和管理费</span><span class="dt">08-30</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-30_lesson-11.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第10课</span><span class="ti">复利的力量</span><span class="dt">08-29</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-29_lesson-10.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第09课</span><span class="ti">相关系数</span><span class="dt">08-28</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-28_lesson-09.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第08课</span><span class="ti">再平衡</span><span class="dt">08-27</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-27_lesson-08.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第07课</span><span class="ti">资产配置</span><span class="dt">08-26</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-26_lesson-07.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第06课</span><span class="ti">定投策略</span><span class="dt">08-26</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-26_lesson-06.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第05课</span><span class="ti">夏普比率</span><span class="dt">08-24</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-24_lesson-05.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第04课</span><span class="ti">最大回撤</span><span class="dt">08-23</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-23_lesson-04.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第03课</span><span class="ti">股息率</span><span class="dt">08-22</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-22_lesson-03.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第02课</span><span class="ti">PB，市净率</span><span class="dt">08-21</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-21_lesson-02.mp3"></audio></div>
-<div class="ep"><div class="ephead"><span class="no">第01课</span><span class="ti">PE，市盈率</span><span class="dt">08-21</span></div><audio controls preload="none" src="https://miaowujiang7.github.io/finance-podcast/2026-08-21_lesson-01.mp3"></audio></div>
-<div class="foot">投资有风险，内容仅供参考 · iPhone/安卓浏览器均可播放</div>
+<div class="sub">每天两三分钟一个小故事 · 点任意一集播放，车机蓝牙连手机即可</div>
+<div class="bar"><button id="playAll">▶ 连播本轮</button><span id="now">选一集开始听</span></div>
+<div id="list">
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-08_lesson-05.mp3" data-date="2026-12-08" data-title="第05课 夏普比率"><span class="no">05</span><span class="ti">夏普比率</span><span class="dt">12/08 · 2:11</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-07_lesson-04.mp3" data-date="2026-12-07" data-title="第04课 最大回撤"><span class="no">04</span><span class="ti">最大回撤</span><span class="dt">12/07 · 2:19</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-06_lesson-03.mp3" data-date="2026-12-06" data-title="第03课 股息率"><span class="no">03</span><span class="ti">股息率</span><span class="dt">12/06 · 2:16</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-05_lesson-02.mp3" data-date="2026-12-05" data-title="第02课 PB，市净率"><span class="no">02</span><span class="ti">PB，市净率</span><span class="dt">12/05 · 2:14</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-04_lesson-01.mp3" data-date="2026-12-04" data-title="第01课 PE，市盈率"><span class="no">01</span><span class="ti">PE，市盈率</span><span class="dt">12/04 · 2:09</span></div>
+</div>
+<details class="old"><summary>上一轮课程（2026-08-21 ~ 2026-12-03 · 45 集）</summary><div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-03_lesson-16.mp3" data-date="2026-12-03" data-title="第16课 ETF折溢价"><span class="no">16</span><span class="ti">ETF折溢价</span><span class="dt">12/03 · 2:33</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-02_lesson-15.mp3" data-date="2026-12-02" data-title="第15课 PE百分位"><span class="no">15</span><span class="ti">PE百分位</span><span class="dt">12/02 · 2:25</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-12-01_lesson-14.mp3" data-date="2026-12-01" data-title="第14课 汇率"><span class="no">14</span><span class="ti">汇率</span><span class="dt">12/01 · 2:25</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-11-30_lesson-13.mp3" data-date="2026-11-30" data-title="第13课 美联储加息和降息"><span class="no">13</span><span class="ti">美联储加息和降息</span><span class="dt">11/30 · 2:26</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-11-29_lesson-12.mp3" data-date="2026-11-29" data-title="第12课 CPI和通胀"><span class="no">12</span><span class="ti">CPI和通胀</span><span class="dt">11/29 · 2:15</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-11-28_lesson-11.mp3" data-date="2026-11-28" data-title="第11课 赎回费和管理费"><span class="no">11</span><span class="ti">赎回费和管理费</span><span class="dt">11/28 · 2:24</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-11-27_lesson-10.mp3" data-date="2026-11-27" data-title="第10课 复利的力量"><span class="no">10</span><span class="ti">复利的力量</span><span class="dt">11/27 · 2:28</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-11-26_lesson-09.mp3" data-date="2026-11-26" data-title="第09课 相关系数"><span class="no">09</span><span class="ti">相关系数</span><span class="dt">11/26 · 2:22</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-28_lesson-10.mp3" data-date="2026-10-28" data-title="第10课 复利的力量"><span class="no">10</span><span class="ti">复利的力量</span><span class="dt">10/28 · 2:28</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-09_lesson-21.mp3" data-date="2026-10-09" data-title="第21课 仓位管理"><span class="no">21</span><span class="ti">仓位管理</span><span class="dt">10/09 · 2:32</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-08_lesson-20.mp3" data-date="2026-10-08" data-title="第20课 止盈策略"><span class="no">20</span><span class="ti">止盈策略</span><span class="dt">10/08 · 2:37</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-07_lesson-19.mp3" data-date="2026-10-07" data-title="第19课 定投微笑曲线"><span class="no">19</span><span class="ti">定投微笑曲线</span><span class="dt">10/07 · 2:24</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-06_lesson-18.mp3" data-date="2026-10-06" data-title="第18课 Alpha和Beta"><span class="no">18</span><span class="ti">Alpha和Beta</span><span class="dt">10/06 · 2:33</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-05_lesson-17.mp3" data-date="2026-10-05" data-title="第17课 久期"><span class="no">17</span><span class="ti">久期</span><span class="dt">10/05 · 2:23</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-10-02_lesson-14.mp3" data-date="2026-10-02" data-title="第14课 汇率"><span class="no">14</span><span class="ti">汇率</span><span class="dt">10/02 · 2:25</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-29_lesson-11.mp3" data-date="2026-09-29" data-title="第11课 赎回费和管理费"><span class="no">11</span><span class="ti">赎回费和管理费</span><span class="dt">09/29 · 2:24</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-24_lesson-06.mp3" data-date="2026-09-24" data-title="第06课 定投策略"><span class="no">06</span><span class="ti">定投策略</span><span class="dt">09/24 · 2:26</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-23_lesson-05.mp3" data-date="2026-09-23" data-title="第05课 夏普比率"><span class="no">05</span><span class="ti">夏普比率</span><span class="dt">09/23 · 2:11</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-22_lesson-04.mp3" data-date="2026-09-22" data-title="第04课 最大回撤"><span class="no">04</span><span class="ti">最大回撤</span><span class="dt">09/22 · 2:19</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-14_lesson-26.mp3" data-date="2026-09-14" data-title="第26课 行业轮动"><span class="no">26</span><span class="ti">行业轮动</span><span class="dt">09/14 · 2:50</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-13_lesson-25.mp3" data-date="2026-09-13" data-title="第25课 估值锚"><span class="no">25</span><span class="ti">估值锚</span><span class="dt">09/13 · 2:43</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-12_lesson-24.mp3" data-date="2026-09-12" data-title="第24课 红利策略的底层逻辑"><span class="no">24</span><span class="ti">红利策略的底层逻辑</span><span class="dt">09/12 · 2:55</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-11_lesson-23.mp3" data-date="2026-09-11" data-title="第23课 黄金的定价逻辑"><span class="no">23</span><span class="ti">黄金的定价逻辑</span><span class="dt">09/11 · 2:45</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-10_lesson-22.mp3" data-date="2026-09-10" data-title="第22课 黑天鹅事件"><span class="no">22</span><span class="ti">黑天鹅事件</span><span class="dt">09/10 · 2:44</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-09_lesson-21.mp3" data-date="2026-09-09" data-title="第21课 仓位管理"><span class="no">21</span><span class="ti">仓位管理</span><span class="dt">09/09 · 2:32</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-08_lesson-20.mp3" data-date="2026-09-08" data-title="第20课 止盈策略"><span class="no">20</span><span class="ti">止盈策略</span><span class="dt">09/08 · 2:37</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-07_lesson-19.mp3" data-date="2026-09-07" data-title="第19课 定投微笑曲线"><span class="no">19</span><span class="ti">定投微笑曲线</span><span class="dt">09/07 · 2:24</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-06_lesson-18.mp3" data-date="2026-09-06" data-title="第18课 Alpha和Beta"><span class="no">18</span><span class="ti">Alpha和Beta</span><span class="dt">09/06 · 2:33</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-05_lesson-17.mp3" data-date="2026-09-05" data-title="第17课 久期"><span class="no">17</span><span class="ti">久期</span><span class="dt">09/05 · 2:23</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-04_lesson-16.mp3" data-date="2026-09-04" data-title="第16课 ETF折溢价"><span class="no">16</span><span class="ti">ETF折溢价</span><span class="dt">09/04 · 2:33</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-03_lesson-15.mp3" data-date="2026-09-03" data-title="第15课 PE百分位"><span class="no">15</span><span class="ti">PE百分位</span><span class="dt">09/03 · 2:25</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-02_lesson-14.mp3" data-date="2026-09-02" data-title="第14课 汇率"><span class="no">14</span><span class="ti">汇率</span><span class="dt">09/02 · 2:25</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-09-01_lesson-13.mp3" data-date="2026-09-01" data-title="第13课 美联储加息和降息"><span class="no">13</span><span class="ti">美联储加息和降息</span><span class="dt">09/01 · 2:26</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-31_lesson-12.mp3" data-date="2026-08-31" data-title="第12课 CPI和通胀"><span class="no">12</span><span class="ti">CPI和通胀</span><span class="dt">08/31 · 2:15</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-30_lesson-11.mp3" data-date="2026-08-30" data-title="第11课 赎回费和管理费"><span class="no">11</span><span class="ti">赎回费和管理费</span><span class="dt">08/30 · 2:24</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-29_lesson-10.mp3" data-date="2026-08-29" data-title="第10课 复利的力量"><span class="no">10</span><span class="ti">复利的力量</span><span class="dt">08/29 · 2:28</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-28_lesson-09.mp3" data-date="2026-08-28" data-title="第09课 相关系数"><span class="no">09</span><span class="ti">相关系数</span><span class="dt">08/28 · 2:22</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-27_lesson-08.mp3" data-date="2026-08-27" data-title="第08课 再平衡"><span class="no">08</span><span class="ti">再平衡</span><span class="dt">08/27 · 2:19</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-26_lesson-07.mp3" data-date="2026-08-26" data-title="第07课 资产配置"><span class="no">07</span><span class="ti">资产配置</span><span class="dt">08/26 · 2:14</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-26_lesson-06.mp3" data-date="2026-08-26" data-title="第06课 定投策略"><span class="no">06</span><span class="ti">定投策略</span><span class="dt">08/26 · 2:26</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-24_lesson-05.mp3" data-date="2026-08-24" data-title="第05课 夏普比率"><span class="no">05</span><span class="ti">夏普比率</span><span class="dt">08/24 · 2:11</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-23_lesson-04.mp3" data-date="2026-08-23" data-title="第04课 最大回撤"><span class="no">04</span><span class="ti">最大回撤</span><span class="dt">08/23 · 2:19</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-22_lesson-03.mp3" data-date="2026-08-22" data-title="第03课 股息率"><span class="no">03</span><span class="ti">股息率</span><span class="dt">08/22 · 2:16</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-21_lesson-02.mp3" data-date="2026-08-21" data-title="第02课 PB，市净率"><span class="no">02</span><span class="ti">PB，市净率</span><span class="dt">08/21 · 2:14</span></div>
+<div class="ep" data-src="https://miaowujiang7.github.io/finance-podcast/2026-08-21_lesson-01.mp3" data-date="2026-08-21" data-title="第01课 PE，市盈率"><span class="no">01</span><span class="ti">PE，市盈率</span><span class="dt">08/21 · 2:09</span></div></details>
+<div class="foot">内容由程序按固定课表自动生成，配音为 AI 语音合成 · 投资有风险，内容仅供参考</div>
+<script>
+var rows=[].slice.call(document.querySelectorAll('.ep'));
+var au=new Audio(),cur=-1;
+function btn(){document.getElementById('playAll').textContent=au.paused?'▶ 连播本轮':'⏸ 播放中'}
+function nowtxt(s){document.getElementById('now').textContent=s}
+function show(i){rows.forEach(function(r,k){r.classList.toggle('on',k===i)});nowtxt(rows[i].getAttribute('data-title'))}
+function play(i){if(i<0||i>=rows.length){au.pause();btn();return}
+  cur=i;au.src=rows[i].getAttribute('data-src');au.play();show(i);btn()}
+rows.forEach(function(r,i){r.addEventListener('click',function(){
+  if(cur===i&&!au.paused){au.pause();btn()}else{play(i)}})});
+au.addEventListener('ended',function(){play(cur+1)});
+au.addEventListener('play',btn);au.addEventListener('pause',btn);
+document.getElementById('playAll').addEventListener('click',function(){
+  au.paused?play(cur<0?0:cur):au.pause()});
+var d=new Date();
+var today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+rows.forEach(function(r){if(r.getAttribute('data-date')===today){
+  var t=document.createElement('span');t.className='today';t.textContent='今天';
+  r.appendChild(t)}});
+</script>
 </body></html>
