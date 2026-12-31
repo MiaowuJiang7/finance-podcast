@@ -21,6 +21,16 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第27课 安全边际</title>
+      <itunes:episode>27</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">finance-class-lesson-27</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0800</pubDate>
+      <itunes:duration>146</itunes:duration>
+      <enclosure url="https://miaowujiang7.github.io/finance-podcast/2027-01-01_lesson-27.mp3" length="879316" type="audio/mpeg"/>
+      <description>每日金融小课堂，第27课。两三分钟，一个小故事讲透一个金融概念。</description>
+    </item>
+    <item>
       <title>第26课 行业轮动</title>
       <itunes:episode>26</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
